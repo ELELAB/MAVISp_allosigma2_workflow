@@ -21,7 +21,7 @@ bash do.sh file.pdb sites.txt
 
 #default distance between heavy atoms  in the residues: 5.5 Å
 #default dG value: 2 kcal/mol
-#default minimum solvent accessibility: 25 %
+#Minimum solvent accessibility: 0%. NACCESS still runs, and residues with 0% accessibility are retained.
 
 #NOTICE!
 # if you need to run filtering with a specific interface file, use the flag --interface 
